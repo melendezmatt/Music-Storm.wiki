@@ -9,3 +9,6 @@ MusicStorm, a SoundCloud clone, is a audio-sharing website where users will be a
 
 List of features needed for the minimum viable product, MVP. 
 
+# [Database Schema](https://github.com/melendezmatt/Music-Storm/wiki/Database-Schema)
+
+Schema of the PostgresQL MusicStorm database.
