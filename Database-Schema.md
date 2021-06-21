@@ -3,10 +3,9 @@
 |-------------|-----------|---------------------|
 | id          | integer   | not null, primary key|
 | username    | string    | not null, unique |
-| firstName   | string    | not null |
-| lastName    | string    | not null |
 | email       | string | not null, unique |
 | password   | binary(hashed) | not null |
+| profileImage  | string |  |
 | created_at | datetime | not null |
 | updated-at | datetime | not null |
 * unique: true on `username` and `email`
@@ -18,9 +17,10 @@
 | userId      | integer   | not null, foreignKey|
 | title       | integer   | not null            |   
 | imageUrl    | string   | not null|  
-| followersId | integer   | not null, foreignKey|           
+| created_at  | datetime | not null |
+| updated-at  | datetime | not null |
 * `userId` references `users` table.
-* `followersId` references `users` table.
+
 
 # `tracks`
 | column name | data type |      details        |
