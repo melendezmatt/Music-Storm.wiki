@@ -45,4 +45,4 @@ MusicStorm, a SoundCloud clone, is a audio-sharing website where users will be a
 > * Momentum Likes
 >> * Logged in users can like other users' tracks and comments. 
 >> * Logged in users can remove their own like from tracks and comments. 
->> * All users can see number of likes on Momentum stories and comments
+>> * All users can see number of likes on MusicStorm tracks and comments. 
