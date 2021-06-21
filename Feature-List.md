@@ -25,7 +25,7 @@ MusicStorm, a SoundCloud clone, is a audio-sharing website where users will be a
 # 5. MusicStorm Comments
 > * Logged in users can comment on other users' tracks. 
 > * Logged in users can edit and delete their own comments. 
-> * All users can view comments on MusicStorm comments. 
+> * All users can view comments on MusicStorm tracks.
 
 # 6. MusicStorm User Pages
 > * Logged in users can edit the content viewable on their user page. 
